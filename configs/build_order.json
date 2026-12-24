@@ -1,0 +1,9 @@
+{
+  "vehicle_id": "VIN_TEST_001",
+  "expected_states": {
+    "valve_cap": "ok",
+    "fuel_flap": "ok",
+    "warning_triangle": "ok",
+    "rear_badge": "ok"
+  }
+}
