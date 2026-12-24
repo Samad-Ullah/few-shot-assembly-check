@@ -1,0 +1,5 @@
+Checkpoint,Shots_per_class,Accuracy_%,False_Reject_%,Miss_Rate_%
+fuel_flap,5,100.0,0.0,0.0
+fuel_flap,20,100.0,0.0,0.0
+valve_cap,5,100.0,0.0,0.0
+valve_cap,20,100.0,0.0,0.0

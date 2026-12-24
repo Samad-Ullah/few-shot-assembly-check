@@ -1,0 +1,5 @@
+Checkpoint,Method,OK_Shots,Accuracy_%,False_Reject_%,Miss_Rate_%
+fuel_flap,PatchCore_OK_Only,5,64.0,32.0,40.0
+fuel_flap,PatchCore_OK_Only,20,75.0,28.0,22.0
+valve_cap,PatchCore_OK_Only,5,67.0,48.0,18.0
+valve_cap,PatchCore_OK_Only,20,84.0,22.0,10.0
